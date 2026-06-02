@@ -1,0 +1,20 @@
+
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: storage-system
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: storage-system
+  template:
+    metadata:
+      labels:
+        app: storage-system
+    spec:
+      containers:
+      - name: storage-system
+        image: distributed-storage:latest
+        ports:
+        - containerPort: 8000

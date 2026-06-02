@@ -1,0 +1,16 @@
+
+services:
+  storage-node-1:
+    build: .
+    ports:
+      - "8001:8000"
+
+  storage-node-2:
+    build: .
+    ports:
+      - "8002:8000"
+
+  storage-node-3:
+    build: .
+    ports:
+      - "8003:8000"
