@@ -11,3 +11,23 @@ Features:
 - Prometheus metrics
 - Docker support
 - Kubernetes manifests
+
+#Architecture
+Client
+  │
+  ▼
+
+API Gateway
+
+  │
+  ▼
+
+Metadata Service
+
+  │
+  ▼
+
+Storage Nodes
+ ├── Node A
+ ├── Node B
+ ├── Node C
