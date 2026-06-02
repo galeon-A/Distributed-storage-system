@@ -16,19 +16,11 @@ Features:
 
 
 Client
-  │
-  ▼
-
+   |
 API Gateway
-
-  │
-  ▼
-
+   |
 Metadata Service
-
-  │
-  ▼
-
+   |
 Storage Nodes
  ├── Node A
  ├── Node B
